@@ -1,0 +1,17 @@
+<svg width="534" height="382" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g style="mix-blend-mode:screen" filter="url(#a)">
+    <path d="M296.482 266.769c-146.653 84.67-274.5643 143.543-409.768 30.64L521.972-69.3568C559.769 99.7829 443.134 182.1 296.482 266.769Z" fill="url(#b)"/>
+  </g>
+  <defs>
+    <radialGradient id="b" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-35 -62 458 -255 280.318 238.284)">
+      <stop offset=".338542" stop-color="#fff"/>
+      <stop offset=".380208" stop-color="#A331CC"/>
+      <stop offset="1" stop-color="#5A2676" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="a" x="-134.677" y="-90.7481" width="685.225" height="471.931" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur stdDeviation="10.6956" result="effect1_foregroundBlur_3360_6706"/>
+    </filter>
+  </defs>
+</svg>

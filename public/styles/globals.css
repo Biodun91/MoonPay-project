@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+/* * {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+  
+} */
+
+* {
+  /* overflow: hidden */
+}
+
+.container {
+  @apply max-w-[1100px] mx-auto;
+}
+
+.container-2{
+  @apply max-w-[1270px] mx-auto
+}
+
+@keyframes scroll {
+  0%   { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+.animate-scroll {
+  animation: scroll 35s linear infinite;
+}
+
+.upper-animation {
+  /* width: 100px;
+  height: 100px;
+  background: red;
+  position: relative; */
+  animation: moveLeft 40s linear infinite;
+}
+
+.lower-animation {
+  /* width: 100px;
+  height: 100px;
+  background: blue;
+  position: relative; */
+  animation: moveRight 40s linear infinite;
+}
+
+@keyframes moveLeft {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+@keyframes moveRight {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+
+@font-face {
+  font-family: 'Sohn';
+  src: url('../fonts/TestSohne-Buch.otf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+body{
+  font-family: Sohn, Arial, Helvetica, sans-serif;
+}
+
+.star-background{
+  background-image: url("/public/images/stars.svg"), url("/public/images/galaxy.svg");
+  background-position: left top, right top;
+  background-repeat: no-repeat, no-repeat;
+  background-size: 300px, 400px;
+}
+
